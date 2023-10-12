@@ -32,14 +32,14 @@ Realizar a prototipação através de telas para melhor entendimento do projeto.
 
 ![image](https://github.com/iNineBD/SGTG-2Sem2023/assets/127275110/46fbe9ef-6ace-47a4-9660-7c0d8cfb8946)
 
-## 📝Conclusão da Sprint
+# 📝Conclusão da Sprint
 Ao final da primeira sprint, espera-se que a equipe tenha uma compreensão clara dos objetivos do projeto e das funcionalidades que devem ser implementadas na primeira versão do produto. Além disso, espera-se que o DER permita uma melhor visualização do processo completo do projeto. Com essas informações em mãos, a equipe estará pronta para dar início à implementação do produto na segunda sprint.
 
-## 📉Burndown 
+# 📉Burndown 
 
 ![image](https://github.com/iNineBD/SGTG-2Sem2023/assets/127275110/f37ee119-dbed-4dce-b69a-a9a22aacf236)
 
-## 💻Tecnologias Utilizadas 
+# 💻Tecnologias Utilizadas 
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Eclipse](https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipse&logoColor=white)
 ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
