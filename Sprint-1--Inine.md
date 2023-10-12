@@ -39,5 +39,9 @@ Ao final da primeira sprint, espera-se que a equipe tenha uma compreensão clara
 
 ![image](https://github.com/iNineBD/SGTG-2Sem2023/assets/127275110/f37ee119-dbed-4dce-b69a-a9a22aacf236)
 
-
-
+## 💻Tecnologias Utilizadas 
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
+![Eclipse](https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipse&logoColor=white)
+![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
+![Scene Builder](https://img.shields.io/badge/scene_builder-orange.svg?style=for-the-badge&logo=&logoColor=orange)
+![ClickUp](https://img.shields.io/badge/clickup-%237B68EE.svg?&style=for-the-badge&logo=clickup&logoColor=white)
