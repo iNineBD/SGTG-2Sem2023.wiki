@@ -22,6 +22,6 @@ O objetivo da primeira Sprint é o planejamento de todo o projeto decidindo quai
 
 ![image](https://github.com/iNineBD/SGTG-2Sem2023/assets/127275110/a83a1f87-e90a-490f-b5d4-a5c2679a3e1a)
 
-
+* 
 ![image](https://github.com/iNineBD/SGTG-2Sem2023/assets/127275110/78257066-48fd-4a59-9b0f-d7c999f6cd54)
 
