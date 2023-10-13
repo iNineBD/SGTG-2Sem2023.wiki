@@ -9,5 +9,5 @@ O objetivo da segunda Sprint do projeto é a importação dos dados fornecidos a
 
 
 # Conclusão da Sprint
-Ao final da segunda sprint, espera-se que a equipe tenha uma compreensão clara dos objetivos do projeto e das funcionalidades que devem ser implementadas na primeira versão do produto. Além disso, espera-se que o fluxograma permita uma melhor visualização do processo completo do produto e ajude a identificar possíveis pontos de melhoria. Com essas informações em mãos, a equipe estará pronta para dar início à implementação do produto na segunda sprint.
+Ao final da segunda sprint, espera-se que 
 
