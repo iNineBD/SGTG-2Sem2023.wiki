@@ -7,6 +7,8 @@ O objetivo da segunda Sprint do projeto é a importação dos dados fornecidos a
 
 ![image](https://github.com/iNineBD/SGTG-2Sem2023/assets/127275110/6a78ecf8-7022-4920-8305-69aeb0aa3208)
 
+Tela apresentada após a confirmação dos dados dos alunos. Neles são apresentados o nome, e-mail institucional, 
+
 ![giphy (1)](https://github.com/iNineBD/SGTG-2Sem2023/assets/117841950/eadef666-2e01-4685-b4a1-09ed292c4da7)
 
 # Conclusão da Sprint
