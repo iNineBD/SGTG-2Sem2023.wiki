@@ -15,5 +15,5 @@ O objetivo da segunda Sprint do projeto é a importação dos dados fornecidos a
  
 
 # Conclusão da Sprint
-Ao final da segunda sprint, espera-se que 
+Ao final da segunda sprint, planejamos entregar o carregamento e armazenamento das informações contidas no arquivo do cliente e passa-las para as telas, de forma que sua apresentação seja clara e de fácil entendimento.
 
