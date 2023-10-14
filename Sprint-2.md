@@ -14,6 +14,6 @@ O objetivo da segunda Sprint do projeto é a importação dos dados fornecidos a
 * O cadastramento de entregas é acessado pela barra de tarefas superior em "Entregas" . Nesta sprint estamos entregando a funcionalidade de cadastramento de entregas ("Nova Entrega"), como apresentado no vídeo, a funcionalidade já possui filtros para possíveis erros. Após cadastramento, as informações inseridas já são adicionadas no banco de dados e apresentadas na tela de exibição "Visualizar entregas". 
  
 
-# Conclusão da Sprint
+# 📝Conclusão da Sprint
 Ao final da segunda sprint, planejamos entregar o carregamento e armazenamento das informações contidas no arquivo do cliente e passa-las para as telas, de forma que sua apresentação seja clara e de fácil entendimento.
 
