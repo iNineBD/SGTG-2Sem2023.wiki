@@ -11,6 +11,9 @@ O objetivo da segunda Sprint do projeto é a importação dos dados fornecidos a
 
 ![giphy (1)](https://github.com/iNineBD/SGTG-2Sem2023/assets/117841950/eadef666-2e01-4685-b4a1-09ed292c4da7)
 
+* O cadastramento de entregas é acessado pela barra de tarefas superior. Nesta sprint estamos entregando a funcionalidade de cadastramento de entregas, como apresentado no vídeo, a funcionalidade já possui filtros, tanto para pesquisa como para possíveis erros. Após cadastramento, as informações inseridas já são adicionadas no banco de dados e apresentadas na tela de exibição "Visualizar Entregas"
+ 
+
 # Conclusão da Sprint
 Ao final da segunda sprint, espera-se que 
 
