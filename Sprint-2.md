@@ -16,5 +16,5 @@ https://github.com/iNineBD/SGTG-2Sem2023/assets/117841950/176bbacd-e170-4c89-9c0
 
 
 # 📝Conclusão da Sprint
-Ao final da segunda sprint, planejamos entregar o carregamento e armazenamento das informações contidas no arquivo do cliente e passa-las para as telas, de forma que sua apresentação seja clara e de fácil entendimento.
+Ao final da segunda sprint, planejamos entregar o carregamento e armazenamento das informações contidas no arquivo do cliente e passa-las para as telas, de forma que sua apresentação seja clara e de fácil entendimento e executarmos a visualização e cadastramento das entregas.
 
