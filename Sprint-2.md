@@ -7,6 +7,7 @@ O objetivo da segunda Sprint do projeto é a importação dos dados fornecidos a
 # 💡Diagrama de Entidade de Relacionamento (DER) - Atualizado
 
 Adicionamos a entidade "Semestre" que esta se relacionando com a entidade "Turma". 
+
 ![Imagem do WhatsApp de 2023-10-14 à(s) 19 05 52_7b8786a4](https://github.com/iNineBD/SGTG-2Sem2023/assets/127275110/9136dc69-be96-4227-846f-70997de5f039)
 
 # 📺 Telas
