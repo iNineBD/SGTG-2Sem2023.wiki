@@ -4,6 +4,12 @@
 # 🎯Objetivos da Sprint
 O objetivo da segunda Sprint do projeto é a importação dos dados fornecidos a partir de um arquivo CSV dado pelo usuário, tratamento dos dados para inseri-los no banco de dados, a partir do banco, mostrar as informações na tela para o usuário e implementar funcionalidades às entregas dos trabalhos de graduação. 
 
+# 💡Diagrama de Entidade de Relacionamento (DER)
+
+![Imagem do WhatsApp de 2023-10-14 à(s) 19 05 52_7b8786a4](https://github.com/iNineBD/SGTG-2Sem2023/assets/127275110/9136dc69-be96-4227-846f-70997de5f039)
+
+# 📺 Telas
+
 * Tela Inicial, o usuario é recebido por essa tela, e por ela o usuario tem acesso a todas as funcionalidades do sistema. O video ilustra o processo de carregamento e tratamento de dados do arquivo disponibilizado pelo cliente.
 
 https://github.com/iNineBD/SGTG-2Sem2023/assets/117841950/4ac68765-e4af-40c2-b3f1-62261b58b74d
@@ -18,5 +24,5 @@ https://github.com/iNineBD/SGTG-2Sem2023/assets/117841950/4ac68765-e4af-40c2-b3f
 
 
 # 📝Conclusão da Sprint
-Ao final da segunda sprint, planejamos entregar o carregamento e armazenamento das informações contidas no arquivo do cliente e passa-las para as telas, de forma que sua apresentação seja clara e de fácil entendimento e executarmos a visualização e cadastramento das entregas.
+Ao final da segunda sprint, planejamos entregar o carregamento e armazenamento das informações contidas no arquivo do cliente, passando-as para as telas de forma que sua apresentação seja de fácil entendimento, e a construção da visualização e cadastramento das entregas.
 
