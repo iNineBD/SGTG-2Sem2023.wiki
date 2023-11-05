@@ -30,4 +30,5 @@ Ao final da segunda sprint, planejamos entregar o carregamento e armazenamento d
 
 # 📉Burndown 
 
-![sprint 2](https://github.com/iNineBD/SGTG-2Sem2023/assets/127262908/6dfed43b-cb35-4621-8db1-d207350cf11b)
+![sprint 2](https://github.com/iNineBD/SGTG-2Sem2023/assets/127262908/fb3f140a-21e3-40a2-8aa3-faf72e26f6e5)
+
