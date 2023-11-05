@@ -8,18 +8,15 @@ O objetivo da terceira Sprint do projeto é o desenvolvimento nos tratamentos de
 
 * Para a tela "Gerenciar Alunos" está sendo entregue a funcionalidade de editar as informações do aluno, que é executada ao clicar em "Visual./Edit." e o "Excluir" para deletar as informações referentes ao cadastro de um aluno, conforme ilustra o vídeo abaixo.
 
-
-https://github.com/iNineBD/SGTG-2Sem2023/assets/117841950/4ac68765-e4af-40c2-b3f1-62261b58b74d
+https://github.com/iNineBD/SGTG-2Sem2023/assets/117841950/81ee4c8f-2b99-4b77-98cf-9f162d69b390
 
 * Para a tela de "Visualizar Entregas" está sendo entregue a funcionalidade de editar as informações contida na entrega, ao clicar em "NOME BOTÃO" e a opção de excluir uma entrega, ao selecionar o "NOME BOTÃO", conforme segue a representação abaixo.
 
-![giphy (1)](https://github.com/iNineBD/SGTG-2Sem2023/assets/117841950/eadef666-2e01-4685-b4a1-09ed292c4da7)
+https://github.com/iNineBD/SGTG-2Sem2023/assets/117841950/e79b05a7-e028-467c-92ea-2e666c7e3626
 
 * Para que o cliente tenha a melhor experiência possível, o sistema conta com tela responsiva, ou seja, faz com que o seu conteúdo se adapte de acordo com o tamanho da tela em que estiver aberta/selecionada (exibida em tela grande ou definida em outro tamanho pelo usuário).
 
- 
-![ezgif com-video-to-gif](https://github.com/iNineBD/SGTG-2Sem2023/assets/117841950/c0cf33c8-8d75-4513-b1dc-f66c51762b77)
-
+https://github.com/iNineBD/SGTG-2Sem2023/assets/117841950/2fb686e4-5155-43fc-b37b-151d0fe9c684
 
 # 📝Conclusão da Sprint
 Ao final da terceira Sprint, planejamos entregar os tratamentos de erros, as funcionalidades de editar e excluir para alunos e entregas, inclusão de nota/feedback e a tela responsiva.
