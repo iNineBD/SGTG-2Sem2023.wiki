@@ -6,11 +6,12 @@ O objetivo da terceira Sprint do projeto é o desenvolvimento nos tratamentos de
 
 # 📺 Telas
 
-* Tela Inicial, o usuario é recebido por essa tela, e por ela o usuario tem acesso a todas as funcionalidades do sistema. O video ilustra o processo de carregamento e tratamento de dados do arquivo disponibilizado pelo cliente.
+* Tela Inicial, o usuario é recebido por essa tela, e por ela o usuario tem acesso a todas as funcionalidades do sistema. O video ilustra o processo de carregamento e tratamento de dados do arquivo disponibilizado pelo cliente
 
 https://github.com/iNineBD/SGTG-2Sem2023/assets/117841950/4ac68765-e4af-40c2-b3f1-62261b58b74d
 
-* Tela apresentada após a confirmação dos dados dos alunos a partir da função "carregar CSV". 
+*
+ Tela apresentada após a confirmação dos dados dos alunos a partir da função "carregar CSV". 
 
 ![giphy (1)](https://github.com/iNineBD/SGTG-2Sem2023/assets/117841950/eadef666-2e01-4685-b4a1-09ed292c4da7)
 
