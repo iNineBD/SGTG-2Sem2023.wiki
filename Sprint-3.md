@@ -23,4 +23,5 @@ Ao término da terceira Sprint, nosso objetivo é entregar os tratamentos de err
 
 # 📉Burndown 
 
-![sprint 3](https://github.com/iNineBD/SGTG-2Sem2023/assets/127262908/cf546417-6e48-4f27-90ff-be0ed74b84d4)
+![sprint 3](https://github.com/iNineBD/SGTG-2Sem2023/assets/127262908/5a4d4f4a-060d-4784-82ba-a90f2e12ca81)
+
