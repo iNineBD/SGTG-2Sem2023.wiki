@@ -28,3 +28,6 @@ https://github.com/iNineBD/SGTG-2Sem2023/assets/117841950/4ac68765-e4af-40c2-b3f
 # 📝Conclusão da Sprint
 Ao final da segunda sprint, planejamos entregar o carregamento e armazenamento das informações contidas no arquivo do cliente, passando-as para as telas de forma que sua apresentação seja de fácil entendimento, e a construção da visualização e cadastramento das entregas.
 
+# 📉Burndown 
+
+![sprint 2](https://github.com/iNineBD/SGTG-2Sem2023/assets/127262908/6dfed43b-cb35-4621-8db1-d207350cf11b)
