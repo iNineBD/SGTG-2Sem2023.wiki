@@ -2,7 +2,7 @@
 
 
 # 🎯Objetivos da Sprint
-O objetivo da terceira Sprint do projeto é o desenvolvimento nos tratamentos de erros que podem ser gerados no sistema, como por exemplo, a duplicação do cadastro de um aluno;  as funcionalidades de editar e excluir para o gerenciamento de alunos e entregas (além de editar/excluir, foi adicionada a opção de cadastro) e a inclusão de Notas/Feedbacks às entregas dos trabalhos de graduação. 
+O objetivo da terceira Sprint do projeto é o desenvolvimento nos tratamentos de erros que podem ser gerados no sistema, como por exemplo, a duplicação do cadastro de um aluno;  as funcionalidades de editar e excluir para o gerenciamento de alunos e entregas (além de editar/excluir, foi adicionada a opção de cadastro) a inclusão de Notas/Feedbacks às entregas dos trabalhos de graduação e a tela responsiva.
 
 # 📺 Funcionalidades 
 
@@ -22,5 +22,5 @@ https://github.com/iNineBD/SGTG-2Sem2023/assets/117841950/4ac68765-e4af-40c2-b3f
 
 
 # 📝Conclusão da Sprint
-Ao final da terceira Sprint, planejamos entregar os tratamentos de erros, as funcionalidades de editar e excluir para alunos e entregas, inclusão de nota/feedback.
+Ao final da terceira Sprint, planejamos entregar os tratamentos de erros, as funcionalidades de editar e excluir para alunos e entregas, inclusão de nota/feedback e a tela responsiva.
 
