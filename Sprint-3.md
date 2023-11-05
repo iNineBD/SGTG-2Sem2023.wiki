@@ -2,7 +2,7 @@
 
 
 # 🎯Objetivos da Sprint
-O objetivo da terceira Sprint do projeto é o desenvolvimento nos tratamentos de erros que podem ser gerados no sistema, como por exemplo, a duplicação do cadastro de um aluno;  as funcionalidades de editar e excluir para o gerenciamento de alunos e entregas (além de editar/excluir, foi adicionada a opção de cadastro) a inclusão de Notas/Feedbacks às entregas dos trabalhos de graduação e a tela responsiva.
+O objetivo da terceira Sprint do projeto é o desenvolvimento nos tratamentos de erros que podem ser gerados no sistema, como por exemplo, a duplicação do cadastro de um aluno,  as funcionalidades de editar e excluir para o gerenciamento de alunos e entregas (além de editar/excluir, foi adicionada a opção de cadastro) a inclusão de Notas/Feedbacks às entregas dos trabalhos de graduação e a tela responsiva.
 
 # 📺 Funcionalidades 
 
