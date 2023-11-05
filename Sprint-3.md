@@ -4,15 +4,15 @@
 # 🎯Objetivos da Sprint
 O objetivo da terceira Sprint do projeto é o desenvolvimento nos tratamentos de erros que podem ser gerados no sistema, como por exemplo, a duplicação do cadastro de um aluno;  as funcionalidades de editar e excluir para o gerenciamento de alunos e entregas (além de editar/excluir, foi adicionada a opção de cadastro) e a inclusão de Notas/Feedbacks às entregas dos trabalhos de graduação. 
 
-# 📺 Editar/Excluir Alunos
+# 📺 Funcionalidades 
 
-* Para a tela "Gerenciar Alunos" está sendo entregue a funcionalidade de editar as informações do aluno que é executada ao clicar em "Visual./Edit." e o "Excluir" para deletar as informações referentes ao cadastro de um aluno, conforme ilustra o vídeo abaixo.
+* Editar/Excluir: Para a tela "Gerenciar Alunos" está sendo entregue a funcionalidade de editar as informações do aluno que é executada ao clicar em "Visual./Edit." e o "Excluir" para deletar as informações referentes ao cadastro de um aluno, conforme ilustra o vídeo abaixo.
 
 
 https://github.com/iNineBD/SGTG-2Sem2023/assets/117841950/4ac68765-e4af-40c2-b3f1-62261b58b74d
 
-* Editar/Excluir Entregas
- Tela apresentada após a confirmação dos dados dos alunos a partir da função "carregar CSV". 
+* Editar/Excluir:
+ (Tela apresentada após a confirmação dos dados dos alunos a partir da função "carregar CSV".)
 
 ![giphy (1)](https://github.com/iNineBD/SGTG-2Sem2023/assets/117841950/eadef666-2e01-4685-b4a1-09ed292c4da7)
 
