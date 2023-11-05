@@ -19,5 +19,5 @@ https://github.com/iNineBD/SGTG-2Sem2023/assets/117841950/e79b05a7-e028-467c-92e
 https://github.com/iNineBD/SGTG-2Sem2023/assets/117841950/2fb686e4-5155-43fc-b37b-151d0fe9c684
 
 # 📝Conclusão da Sprint
-Ao final da terceira Sprint, planejamos entregar os tratamentos de erros, as funcionalidades de editar e excluir para alunos e entregas, inclusão de nota/feedback e a tela responsiva.
+Ao término da terceira Sprint, nosso objetivo é entregar os tratamentos de erros, possibilitando um uso mais confiável para o professor. Além disso, planejamos implementar as funcionalidades de edição e exclusão, proporcionando ao professor maior controle sobre o conteúdo. A inclusão de notas e feedback visa melhorar a organização. Por fim, a responsabilidade da tela tornará possível ao professor acessar a aplicação de forma eficaz em uma variedade de monitores.
 
