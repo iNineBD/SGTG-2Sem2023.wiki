@@ -15,8 +15,8 @@ https://github.com/iNineBD/SGTG-2Sem2023/assets/117841950/4ac68765-e4af-40c2-b3f
 
 ![giphy (1)](https://github.com/iNineBD/SGTG-2Sem2023/assets/117841950/eadef666-2e01-4685-b4a1-09ed292c4da7)
 
-*( Tratamento de Erros 
-O cadastramento de entregas é acessado pela barra de tarefas superior em "Entregas" . Nesta sprint estamos entregando a funcionalidade de cadastramento de entregas ("Nova Entrega"), como apresentado no vídeo, a funcionalidade já possui filtros para possíveis erros. Após cadastramento, as informações inseridas já são adicionadas no banco de dados e apresentadas na tela de exibição "Visualizar entregas". )
+* Para que o cliente tenha a melhor experiência possível, o sistema conta com tela responsiva, ou seja, faz com que o seu conteúdo se adapte de acordo com o tamanho da tela em que estiver aberta/selecionada (exibida em tela grande ou definida em outro tamanho pelo usuário).
+
  
 ![ezgif com-video-to-gif](https://github.com/iNineBD/SGTG-2Sem2023/assets/117841950/c0cf33c8-8d75-4513-b1dc-f66c51762b77)
 
