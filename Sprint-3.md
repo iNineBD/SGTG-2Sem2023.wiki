@@ -6,7 +6,8 @@ O objetivo da terceira Sprint do projeto é o desenvolvimento nos tratamentos de
 
 # 📺 Telas
 
-* Tela Inicial, o usuario é recebido por essa tela, e por ela o usuario tem acesso a todas as funcionalidades do sistema. O video ilustra o processo de carregamento e tratamento de dados do arquivo disponibilizado pelo cliente
+* O Gerenciar Alunos é acessado pela barra de tarefas superior em "Alunos". Nesta sprint estamos entregando a funcionalidade de editar as informações do aluno, ao clicar em "Visual./Edit." e o "Excluir" para deletar a linha na tabela, referente ao cadastro de um aluno, conforme ilustra o vídeo abaixo.
+
 
 https://github.com/iNineBD/SGTG-2Sem2023/assets/117841950/4ac68765-e4af-40c2-b3f1-62261b58b74d
 
