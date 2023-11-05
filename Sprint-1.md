@@ -37,7 +37,8 @@ Ao final da primeira sprint, espera-se que a equipe tenha uma compreensão clara
 
 # 📉Burndown 
 
-![image](https://github.com/iNineBD/SGTG-2Sem2023/assets/127275110/f37ee119-dbed-4dce-b69a-a9a22aacf236)
+![sprint 1](https://github.com/iNineBD/SGTG-2Sem2023/assets/127262908/8e3b43bb-5221-40a9-8174-af3fa40ac3d4)
+
 
 # 💻Tecnologias Utilizadas 
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
