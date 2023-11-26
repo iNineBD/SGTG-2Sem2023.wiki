@@ -5,7 +5,7 @@ O objetivo da quarta Sprint é a criação dos relatórios solicitados pelo clie
 
 
 # 💡Diagrama de Entidade de Relacionamento (DER) - Atualizado
-Retificamos o relacionamento do aluno, criando uma nova entidade "tipo" para melhor organização.
+Retificamos o relacionamento do aluno, através de uma nova entidade "tipo" para melhor organização.
 
 ![image](https://github.com/iNineBD/SGTG-2Sem2023/assets/127275110/381c215e-9934-4e1a-b35f-61793a852a62)
 
@@ -15,11 +15,11 @@ Retificamos o relacionamento do aluno, criando uma nova entidade "tipo" para mel
 
 https://github.com/iNineBD/SGTG-2Sem2023/assets/127275110/83901b18-5984-4536-810c-00588c4f8794
 
-* Tela de Aptos a Defender é um dos relatório que tem como objetivo listar os alunos aptos a defender seus trabalhos naquele semestre. Estão na lista apenas alunos que realizaram todas as entregas. 
+* Tela de Aptos a Defender é um dos relatórios que tem como o objetivo de listar apenas os alunos que estão aptos a defender seus trabalhos naquele semestre e que realizaram todas as entregas.
 
 https://github.com/iNineBD/SGTG-2Sem2023/assets/127275110/6271fac7-0040-481a-a245-797dd8a3ba30
 
-* Tela de transporte de notas serve para auxilio do professor na atribuição de notas para o site escolar.
+* Tela de transporte de notas serve para auxiliar o professor na atribuição de notas para o site escolar (SIGA).
 
 https://github.com/iNineBD/SGTG-2Sem2023/assets/127275110/fbfbe219-08af-4465-a625-c5697b584588
 
@@ -27,7 +27,7 @@ https://github.com/iNineBD/SGTG-2Sem2023/assets/127275110/fbfbe219-08af-4465-a62
 
 https://github.com/iNineBD/SGTG-2Sem2023/assets/127275110/1ab6bd12-7ed9-437b-91a6-596add4b76a8
 
-* Tela de Acompanhamento de Notas lista todos os alunos presentes no CSV, como foco principal a apresentação da media do aluno. 
+* A Tela de Acompanhamento de Notas, lista todos os alunos presentes no arquivo importado no sistema (CSV), tendo como foco principal a apresentação da média do aluno.
 
 https://github.com/iNineBD/SGTG-2Sem2023/assets/127275110/dfc65d11-2639-47bc-a70a-3103eb99a1ad
 
