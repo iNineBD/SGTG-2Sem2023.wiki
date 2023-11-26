@@ -1,7 +1,7 @@
-<h1 align="center">🚨Sprint-2 06/11/2023 a 26/11/2023</h1>
+<h1 align="center">🚨Sprint-4 06/11/2023 a 26/11/2023</h1>
 
 # 🎯Objetivos da Sprint
-O objetivo da quarta Sprint é a criação dos relatórios solicitados pelo cliente, com foco principal no acompanhamento do progresso dos alunos. E documentação de todo o projeto.
+O objetivo da quarta Sprint foi a criação dos relatórios solicitados pelo cliente, com foco principal no acompanhamento do progresso dos alunos. Foi feito também a documentação de todo o projeto para melhor compreensão e entendimento do funcionamento do sistema.
 
 
 # 💡Diagrama de Entidade de Relacionamento (DER) - Atualizado
